@@ -13,7 +13,7 @@ export function Faq() {
         <div className="lg:sticky lg:top-28 lg:self-start">
           <Reveal>
             <Eyebrow className="text-mute">Good to know</Eyebrow>
-            <h2 className="display mt-5 text-[clamp(3.2rem,6.4vw,6.4rem)]">
+            <h2 className="display mt-5 text-[clamp(2.4rem,6.4vw,6.4rem)]">
               Before you <span className="text-ember">come.</span>
             </h2>
           </Reveal>

@@ -72,7 +72,7 @@ function Panel({
       >
         <div className="w-full lg:w-[min(42vw,600px)]">
           <p className="eyebrow inline-block bg-ink/80 px-2.5 py-1.5 text-ember">{p.category}</p>
-          <h3 className="display mt-3 text-[clamp(3rem,5.4vw,5.4rem)] text-bone">{p.name}</h3>
+          <h3 className="display mt-3 text-[clamp(2.2rem,5.4vw,5.4rem)] text-bone">{p.name}</h3>
           <p className="mt-3 max-w-md text-bone/85">{p.blurb}</p>
 
           <button type="button" onClick={() => onPick(p.id)} className="btn mt-6">
@@ -93,7 +93,7 @@ export function Classes({ onPick }: { onPick: (id: string) => void }) {
         <div className="grid gap-8 lg:grid-cols-[1.4fr_1fr] lg:items-end">
           <Reveal>
             <Eyebrow className="text-mute">Programs &amp; Training</Eyebrow>
-            <h2 className="display mt-5 text-[clamp(3.2rem,7.6vw,7.6rem)]">
+            <h2 className="display mt-5 text-[clamp(2.4rem,7.6vw,7.6rem)]">
               Ways to <span className="text-ember">train.</span>
             </h2>
           </Reveal>

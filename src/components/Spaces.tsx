@@ -61,7 +61,7 @@ function Gallery() {
           <div className="flex w-[82vw] shrink-0 flex-col justify-between py-1 sm:w-[52vw] lg:w-[34vw]">
             <div>
               <Eyebrow className="text-stone">What's inside</Eyebrow>
-              <h2 className="display mt-5 text-[clamp(3.2rem,7vw,7rem)] text-ink">
+              <h2 className="display mt-5 text-[clamp(2.4rem,7vw,7rem)] text-ink">
                 Train, sweat,
                 <br />
                 and <span className="text-ember-deep">recover.</span>
@@ -94,7 +94,7 @@ function Gallery() {
                 <span className="text-ember">0{i + 1}</span> / 0{spaces.length}
               </p>
               <figcaption className="absolute inset-x-5 bottom-5 text-bone">
-                <span className="display block text-[clamp(2.6rem,4.4vw,4.4rem)]">{s.name}</span>
+                <span className="display block text-[clamp(2.1rem,4.4vw,4.4rem)]">{s.name}</span>
                 <span className="mt-2 block max-w-[26ch] text-bone/80">{s.line}</span>
               </figcaption>
             </figure>
@@ -118,7 +118,7 @@ export function Spaces() {
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,2.2fr)] lg:gap-16">
           <Reveal>
             <Eyebrow className="text-stone">Listed services</Eyebrow>
-            <h3 className="display mt-5 text-[clamp(2.6rem,4.6vw,4.6rem)]">
+            <h3 className="display mt-5 text-[clamp(2.2rem,4.6vw,4.6rem)]">
               Everything <span className="text-ember-deep">offered.</span>
             </h3>
           </Reveal>

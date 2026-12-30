@@ -17,7 +17,7 @@ export function Footer() {
     <footer className="relative overflow-clip bg-coal">
       <div className="mx-auto max-w-[1600px] px-5 pt-20 md:px-10 md:pt-28">
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-          <p className="display max-w-[13ch] text-[clamp(3rem,6.4vw,6.4rem)]">
+          <p className="display max-w-[13ch] text-[clamp(2.3rem,6.4vw,6.4rem)]">
             Eat clean. <span className="text-ember">Train dirty.</span>
           </p>
           <a href="#free-pass" className="btn self-start md:self-auto">

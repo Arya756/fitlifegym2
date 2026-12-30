@@ -25,7 +25,7 @@ export function Reviews() {
             <Eyebrow className="text-mute">
               {gym.rating.score} ★ · {gym.rating.count} {gym.rating.source} reviews
             </Eyebrow>
-            <h2 className="display mt-5 text-[clamp(3.2rem,7.6vw,7.6rem)]">
+            <h2 className="display mt-5 text-[clamp(2.4rem,7.6vw,7.6rem)]">
               Word on <span className="text-ember">the floor.</span>
             </h2>
           </Reveal>

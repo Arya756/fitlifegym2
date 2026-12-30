@@ -49,7 +49,7 @@ function PlanCard({ plan, step, featured, saving }: { plan: Plan; step: number; 
         )}
       </div>
 
-      <p className="display mt-7 text-[clamp(3.8rem,5vw,4.8rem)] leading-none [font-stretch:74%]">
+      <p className="display mt-7 text-[clamp(3rem,5vw,4.8rem)] leading-none [font-stretch:74%]">
         ₹{plan.price.toLocaleString("en-IN")}
       </p>
 
@@ -108,7 +108,7 @@ export function Pricing() {
         <div className="grid gap-8 lg:grid-cols-[1.5fr_1fr] lg:items-end">
           <Reveal>
             <Eyebrow className="text-stone">Membership</Eyebrow>
-            <h2 className="display mt-5 text-[clamp(3.2rem,7.6vw,7.6rem)]">
+            <h2 className="display mt-5 text-[clamp(2.4rem,7.6vw,7.6rem)]">
               The longer you stay, the <span className="text-ember-deep">less you pay.</span>
             </h2>
           </Reveal>

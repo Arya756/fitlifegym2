@@ -104,10 +104,10 @@ function GrowingRoom() {
         >
           <Eyebrow className="text-bone/85">{gym.address.line2}</Eyebrow>
           <p className="mt-5">
-            <span className="display block text-[clamp(5rem,18vw,15rem)] leading-[0.78] text-bone">
+            <span className="display block text-[clamp(4rem,18vw,15rem)] leading-[0.78] text-bone">
               {gym.rating.score}★
             </span>
-            <span className="display display-wide mt-2 block text-[clamp(1.3rem,3.6vw,3.2rem)] text-ember md:mt-4">
+            <span className="display display-wide mt-2 block text-[clamp(1.15rem,3.6vw,3.2rem)] text-ember md:mt-4">
               Google rating
             </span>
           </p>
@@ -164,7 +164,7 @@ function Statement() {
         <Eyebrow className="text-mute">Our motto</Eyebrow>
         <p
           ref={ref}
-          className="display mt-8 max-w-[22ch] text-[clamp(2.6rem,7.4vw,7.5rem)] leading-[0.92] text-bone [font-stretch:68%]"
+          className="display mt-6 max-w-[22ch] text-[clamp(2rem,7.4vw,7.5rem)] leading-[0.94] text-bone [font-stretch:68%] md:mt-8 md:leading-[0.92]"
         >
           {words.map((w, i) => (
             <Word

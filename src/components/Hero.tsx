@@ -5,7 +5,7 @@ import { gym } from "../data/gym";
 import { FlexText } from "./FlexText";
 import { Arrow, EASE, StatusPill } from "./ui";
 
-/** Rotating stamp that points at the free pass. */
+/** Rotating stamp that points at the visit enquiry section. */
 function SpinBadge() {
   return (
     <a
@@ -41,30 +41,43 @@ export function Hero() {
     <section
       ref={ref}
       id="top"
-      className="grain relative isolate flex min-h-[100svh] flex-col justify-end overflow-clip bg-ink"
+      className="grain relative isolate flex flex-col justify-end overflow-clip bg-ink md:min-h-[100svh]"
     >
-      {/* Photograph */}
-      <motion.div aria-hidden className="absolute inset-0 -z-20" style={{ y: imgY, scale: imgScale }}>
-        <img src={heroImg} alt="" className="h-full w-full object-cover object-[77%_35%] md:object-[73%_42%]" />
+      {/* Mobile photo: crisp, unobstructed top stage so the subject is clearly visible */}
+      <div className="relative h-[46svh] min-h-[300px] w-full overflow-hidden md:hidden">
+        <img
+          src={heroImg}
+          alt="A_Fitlife Gym athlete posing in front of the squat rack under warm orange lighting"
+          className="h-full w-full object-cover object-[72%_18%]"
+        />
+        <div
+          aria-hidden
+          className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-ink/75 via-ink/25 to-transparent"
+        />
+        <div
+          aria-hidden
+          className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-ink via-ink/60 to-transparent"
+        />
+      </div>
+
+      {/* Desktop photo: full-bleed background with parallax */}
+      <motion.div aria-hidden className="absolute inset-0 -z-20 hidden md:block" style={{ y: imgY, scale: imgScale }}>
+        <img src={heroImg} alt="" className="h-full w-full object-cover object-[73%_38%]" />
       </motion.div>
       <div
         aria-hidden
-        className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(11,10,9,.55)_0%,rgba(11,10,9,.05)_26%,rgba(11,10,9,.05)_45%,rgba(11,10,9,.85)_90%)] md:bg-[linear-gradient(90deg,rgba(11,10,9,.9)_0%,rgba(11,10,9,.45)_42%,rgba(11,10,9,0)_72%)]"
+        className="absolute inset-0 -z-10 hidden bg-[linear-gradient(90deg,rgba(11,10,9,.92)_0%,rgba(11,10,9,.52)_42%,rgba(11,10,9,0)_74%)] md:block"
       />
-      <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-2/5 bg-gradient-to-t from-ink to-transparent" />
-      <motion.div aria-hidden className="absolute inset-0 -z-10 bg-ink" style={{ opacity: veil }} />
+      <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 hidden h-2/5 bg-gradient-to-t from-ink to-transparent md:block" />
+      <motion.div aria-hidden className="absolute inset-0 -z-10 hidden bg-ink md:block" style={{ opacity: veil }} />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1600px] px-5 pb-9 pt-28 md:px-10 md:pb-12">
-        {/* Phone-only scrim that follows the text block, whatever the screen height */}
-        <div
-          aria-hidden
-          className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(11,10,9,0)_0%,rgba(11,10,9,.5)_20%,rgba(11,10,9,.8)_45%,rgba(11,10,9,.96)_100%)] md:hidden"
-        />
+      {/* Content */}
+      <div className="relative z-10 mx-auto w-full max-w-[1600px] px-5 pb-9 pt-2 md:px-10 md:pb-12 md:pt-28">
         <motion.p
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.15, ease: EASE }}
-          className="eyebrow mb-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-bone/90 [text-shadow:0_1px_14px_rgba(11,10,9,.95)] md:mb-6"
+          className="eyebrow mb-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-bone/90 md:mb-6"
         >
           <span aria-hidden className="inline-block h-px w-8 bg-ember" />
           {gym.name}
@@ -78,26 +91,26 @@ export function Hero() {
           intro
           scrollCompress
           base={66}
-          className="text-[19vw] leading-[0.8] text-bone md:text-[min(14.2vw,15.5rem)]"
+          className="text-[12.2vw] leading-[0.86] text-bone sm:text-[11.2vw] md:text-[min(10.8vw,13rem)] md:leading-[0.82]"
           lines={[[{ text: "Eat Clean" }], [{ text: "& Train " }, { text: "Dirty", className: "text-ember" }]]}
         />
 
-        <div className="mt-8 flex flex-col gap-8 md:mt-10 lg:flex-row lg:items-end lg:justify-between">
+        <div className="mt-5 flex flex-col gap-6 md:mt-10 md:gap-8 lg:flex-row lg:items-end lg:justify-between">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 0.9, ease: EASE }}
+            transition={{ duration: 1, delay: 0.65, ease: EASE }}
             className="max-w-xl"
           >
-            <p className="text-lg leading-relaxed text-bone/85 md:text-xl">
+            <p className="text-[0.98rem] leading-relaxed text-bone/80 md:text-xl md:text-bone/85">
               Unisex gym on Ratanpur Rd, Begusarai. Gym floor, Crossfit, Zumba, Sauna &amp; Personal Training — built
               since {gym.founded}.
             </p>
-            <div className="mt-7 flex flex-wrap items-center gap-x-8 gap-y-4">
+            <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3 md:mt-7 md:gap-x-8 md:gap-y-4">
               <a href="#free-pass" className="btn">
                 Plan a visit <Arrow />
               </a>
-              <a href="#classes" className="link-line text-bone">
+              <a href="#classes" className="link-line text-sm text-bone md:text-base">
                 Explore programs
               </a>
             </div>
@@ -106,12 +119,12 @@ export function Hero() {
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 1.2, delay: 1.2 }}
-            className="flex items-end justify-between gap-8 lg:justify-end"
+            transition={{ duration: 1.2, delay: 0.9 }}
+            className="flex items-end justify-between gap-8 border-t border-bone/10 pt-4 md:border-t-0 md:pt-0 lg:justify-end"
           >
-            <div className="space-y-2 lg:text-right">
+            <div className="space-y-1.5 md:space-y-2 lg:text-right">
               <StatusPill className="text-bone lg:whitespace-nowrap" />
-              <p className="font-mono text-[0.68rem] uppercase tracking-[0.14em] text-bone/60 lg:whitespace-nowrap">
+              <p className="font-mono text-[0.64rem] uppercase tracking-[0.12em] text-bone/60 md:text-[0.68rem] md:tracking-[0.14em] lg:whitespace-nowrap">
                 {gym.address.line1}, Begusarai
               </p>
             </div>

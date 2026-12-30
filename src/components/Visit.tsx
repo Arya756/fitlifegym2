@@ -108,7 +108,7 @@ export function Visit() {
         <div className="border-t border-bone/15 pt-20 md:pt-28">
           <Reveal>
             <Eyebrow className="text-mute">Find us</Eyebrow>
-            <h2 className="display mt-5 text-[clamp(3.2rem,7.6vw,7.6rem)]">
+            <h2 className="display mt-5 text-[clamp(2.4rem,7.6vw,7.6rem)]">
               Ratanpur Rd,
               <br />
               <span className="text-ember">Begusarai.</span>

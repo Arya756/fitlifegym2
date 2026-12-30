@@ -382,7 +382,7 @@ export function Booking({ pick }: { pick: ClassPick }) {
               <span aria-hidden className="inline-block h-px w-8 bg-ink" />
               Visit &amp; enquiry
             </p>
-            <h2 className="display mt-5 text-[clamp(3.6rem,8.6vw,8.6rem)]">
+            <h2 className="display mt-5 text-[clamp(2.5rem,8.6vw,8.6rem)]">
               Come see the <span className="text-chalk">floor.</span>
             </h2>
 
